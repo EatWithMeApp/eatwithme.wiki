@@ -20,11 +20,12 @@
 * Guang Zhu - Developer
 * Masaba Gofran - Client
 * Elena Williams - Tutor
-# Stakeholders
+
+***
 * Project Manager - Oversees project direction
 * Communications Officer - Primary point of contact for client and coordinator for client meetings
 * Lead Developer - Organises integration of app components built by the team and can help with technical questions
-# Project Milestones
+# Stakeholders
 * Client
   * Interests - Wants to see her idea realised and used by university students
   * Concerns - What can the team deliver in the time available? Will the application be accepted and used by the students?
@@ -37,6 +38,8 @@
 * Our Team
   * Interests - Want to gain experience working on real life projects and want to see the app
   * Concerns - Managing client expectations, delivering something usable, working in an organised and effective manner as a team
+# Project Milestones
+
 # Project Plan
 
 # Communication Plan
