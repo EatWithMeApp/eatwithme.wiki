@@ -125,8 +125,8 @@ We have moved away from Azure DevOps to Github use for Project Backlog, task all
 
 **Code Repository**
  
-[Github]()  
-[Invision]()  
+[Github](https://github.com/MufasaTheMusician/eatwithme)  
+[Invision](https://projects.invisionapp.com/prototype/EatWithMe-Testing-Ver2-cjuqyaoy1002rdp01igmfe90m)  
 
 * MVP will be written in Dart using Google Flutter (see App Technology Research for our decision process)  
 * Invision is the interactive wireframe for Proof of Concept demonstration and UI/UX testing  
