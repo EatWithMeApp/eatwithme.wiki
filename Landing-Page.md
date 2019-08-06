@@ -32,31 +32,21 @@ Agile development cycle - sprints over the course of audit periods
 
 Project Manager: oversees project direction  
 Communications Officer: primary point of contact for client and coordinator for client meetings  
-Lead Developer: Organises integration of app components built by the team and can help with technical questions.  
-## Stakeholders  
-Here is a list of stakeholders and their corresponding interests & concerns.  
+Lead Developer: Organises integration of app components built by the team and can help with technical questions.
 
-1. Stakeholder：Client
-    * Interests：Wants to see her idea realised and used by university students
-    * Concerns：What can the team deliver in the time available? Will the application be accepted and used by the 
-    students?
-
-1. Stakeholder：Tutors/Shadow Team/Assessors
-    * Interests：To evaluate the project process and progress to ensure we are on the right path
-    * Concerns：Project code and processes are clear, documented and are available to all assessors for evaluation
-  
-1. Stakeholder：University Students
-    * Interests：Making new friends and having a positive university experience
-    * Concerns：Having people to socialise with, easy to use experience
-  
-2. Stakeholder：Our team
-    * Interests：Want to gain experience working on real life projects and want to see the app
-    * Concerns：Managing client expectations, delivering something usable, working in an organised and effective manner as 
-    a team
-
-
- 
-
+## Stakeholders
+* Client
+  * Interests：Wants to see her idea realised and used by university students
+  * Concerns：What can the team deliver in the time available? Will the application be accepted and used by the students
+* Tutors/Shadow Team/Assessors
+  * Interests：To evaluate the project process and progress to ensure we are on the right path
+  * Concerns：Project code and processes are clear, documented and are available to all assessors for evaluation
+* University Students
+  * Interests：Making new friends and having a positive university experience
+  * Concerns：Having people to socialise with, easy to use experience
+* Our team
+  * Interests：Want to gain experience working on real life projects and want to see the app
+  * Concerns：Managing client expectations, delivering something usable, working in an organised and effective manner as a team
 
 ## Project Milestones
 **Week 1 - Audit 1**  
@@ -85,27 +75,19 @@ Here is a list of stakeholders and their corresponding interests & concerns.
   
 
 ## Communication Plan
-* Communication Type：Daily (Team)  
-    Method：Daily online communication via Slack  
-    
-* Communication Type：Weekly (Team)  
-    Method：Check in via Slack with update on progress, roadblocks, and foreseeable issues.   
-            Check in days Monday, Tuesday, Friday and Sunday.  
-    
-* Communication Type：Weekly (Client)   
-    Method：In person meeting with client, Communications Officer and additional team member to discuss progress, 
-            roadblocks and foreseeable issues.  
-    
-* Communication Type：Anytime (Client)   
-    Method：Online communication via Slack whenever clarification/updating is needed.  
-    
-
-
-
+* Daily Team Communication
+  * Via various Slack Channels
+* Weekly Team Communication
+  * Check-ins via Slack channel with update on progress, roadblocks, and foreseeable issues
+  * Check-ins on Monday, Tuesday, Friday and Sunday
+  * There will usually be face-to-face meetings on Thursday from 6pm in the Marie Ray Teaching building
+* Weekly Client Communication
+  * As client is now more remote will attempt to have Skype sessions during the team's face-to-face meetings however, if the client is unable to attend the Communications Officer (Ben) will have a one-on-one Skype session with the client to provide updates and gather any additional information
+* Regular Client Communication
+  * Via various Slack channels whenever clarification/updating is needed 
 
 ### Task Allocations
-We have moved away from Azure DevOps to Github use for Project Backlog, task allocations and Sprint planning.  
-
+* Task allocations will be reflected via the Github Issues and Projects tabs
 
 ## Quick Links
 
