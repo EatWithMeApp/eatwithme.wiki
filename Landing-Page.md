@@ -49,17 +49,13 @@ Lead Developer: Organises integration of app components built by the team and ca
   * Concerns：Managing client expectations, delivering something usable, working in an organised and effective manner as a team
 
 ## Project Milestones
-**Week 1 - Audit 1**  
-*      
-  
-**Audit 1 - Audit 2**   
-* 
+**Week 1 - Audit 1**
+
+**Audit 1 - Audit 2**
 
 **Audit 2 - End of Mid-Semester Break**
-* 
 
 **End of Mid-Semester Break - Audit 3**
-*
 
 ## Project Plan
 
@@ -90,7 +86,7 @@ Lead Developer: Organises integration of app components built by the team and ca
 * [Sprints](https://github.com/MufasaTheMusician/eatwithme/projects/2)
 
 ### Documentation and Governance
-[Google Docs](https://drive.google.com/open?id=1uy7FvAyrGk5T-nk2WslD6AiAzaUevFXb)
+[Github EatWithMe Wiki](https://github.com/MufasaTheMusician/eatwithme/wiki)
 
 ### Team and Client Communication
 * [Slack #general](https://eatwithmeapp.slack.com/messages/CGL884B2T)
