@@ -6,7 +6,7 @@ Picture this, you’re on your university campus, it’s 9am and all your friend
 # Links
 * [Landing Page](https://github.com/MufasaTheMusician/eatwithme/wiki/Landing-Page)
 * [Statement of Work](https://github.com/MufasaTheMusician/eatwithme/wiki/Statement-of-Work)
-* [Audit Progress Reports](https://github.com/MufasaTheMusician/eatwithme/wiki/(Audit-Progress-Reports)
+* [Audit Progress Reports](https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Progress-Reports)
 * [Feedback and Reflection Log](https://github.com/MufasaTheMusician/eatwithme/wiki/Feedback-and-Reflection-Log)
 * [Meeting Minutes](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes)
 * [Tutorial Minutes](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes)
