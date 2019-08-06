@@ -50,29 +50,18 @@ Lead Developer: Organises integration of app components built by the team and ca
 
 ## Project Milestones
 **Week 1 - Audit 1**  
-*         
-*       
+*      
   
 **Audit 1 - Audit 2**   
-*     
-*     
-    
-**End of Mid-semester Break - Audit 3**
-  
-*  
-*  
-    
+* 
+
+**Audit 2 - End of Mid-Semester Break**
+* 
+
+**End of Mid-Semester Break - Audit 3**
+*
 
 ## Project Plan
-**example 1**  
-*time:*
-  
-**example 2**  
-*time:*
-  
-**example 3**  
-*time:*
-  
 
 ## Communication Plan
 * Daily Team Communication
