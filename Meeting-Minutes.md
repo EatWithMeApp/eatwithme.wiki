@@ -1,7 +1,13 @@
 # Quick Links to Specific Meeting Minutes
 * [Team Meeting - 31st July 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes/#meeting-31st-july-2019)
 
+***
+
 # Meeting Template
+## Logistics
+* Time:
+* Location:
+
 ## Attendance
 * Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
 ## Apologies
@@ -10,7 +16,13 @@
 
 ## Actions
 
+***
+
 # Meeting 31st July 2019
+## Logistics
+* Time: 6pm-7pm
+* Location: Marie Ray Teaching Building
+
 ## Attendance
 * Brian, Ben, Joel, Tianning, Tingwei
 
@@ -55,3 +67,5 @@
 * Migrate Docs - Joel + Tianning
 * Issues metadata - Joel + Tianning
 * Wiki - Joel + Tianning
+
+***
