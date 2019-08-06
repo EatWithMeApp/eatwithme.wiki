@@ -21,29 +21,21 @@ Promoting a positive social environment in universities by connecting people who
 ### Method  
 Agile development cycle - sprints over the course of audit periods  
 ## Team Structure and Members  
-Benjamin Storer
-Communications Officer + Developer   
+Benjamin Storer:    Communications Officer + Developer   
   
-Brian Vatcky
-Project Manager + Lead Developer  
+Brian Vatcky:    Project Manager + Lead Developer  
   
-Guang Zhu
-Developer  
+Guang Zhu:    Developer  
   
-Joel Groves
-Developer  
+Joel Groves:    Developer  
   
-Tianning Fan 
-Developer  
+Tianning Fan:    Developer  
   
-Tingwei Zeng
-Developer  
+Tingwei Zeng:    Developer  
   
-Masaba Gofran
-Client  
+Masaba Gofran:    Client  
   
-Elena Williams
-Tutor  
+Elena Williams:    Tutor  
 
 Project Manager: oversees project direction  
 Communications Officer: primary point of contact for client and coordinator for client meetings  
