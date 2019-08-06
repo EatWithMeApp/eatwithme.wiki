@@ -3,7 +3,7 @@
 ## Audit Notes
 > Shadows, Tutors, and Conveners, please click the relevant audit link to see a progress report for that audit period:   
      
-*    Review [[Audit 1|Audit 1]]  Progress Report  
+*    Review [[Audit 1|https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Progress-Reports#audit-1-progress-report]]  Progress Report  
 *    Review [[Audit 2|Audit 2]]  Progress Report    
 *    Review [[Audit 2|Audit 2]]  Progress Report    
 
