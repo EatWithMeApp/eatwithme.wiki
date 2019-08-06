@@ -101,7 +101,7 @@ Lead Developer: Organises integration of app components built by the team and ca
 * [Design and Analysis Folder](https://drive.google.com/drive/u/0/folders/16uIr0RZ5p3O8lrxNALk2mq3OdeRfsjsv)
 * TODO Link to feedback and reflection log
 * TODO link to new statement of work
-* TODO link to new glossary
+* [Glossary](https://github.com/MufasaTheMusician/eatwithme/wiki/Glossary)
  
 ## Legacy Links
 * [Legacy Project Management  (Google Drive) - Semester 1 2019](https://drive.google.com/drive/u/0/folders/1uy7FvAyrGk5T-nk2WslD6AiAzaUevFXb)
