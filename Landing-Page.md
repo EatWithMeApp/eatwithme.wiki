@@ -2,9 +2,10 @@
 
 ## Audit Notes
 > Shadows, Tutors, and Conveners, please click the relevant audit link to see a progress report for that audit period:   
-Audit 1            Review Landing Page + Review Audit 1 Progress Report  
-Audit 2            Review Landing Page + Review Audit 2 Progress Report  
-Audit 3            Review Landing Page + Review Audit 3 Progress Report  
+     
+*    Review [[Audit 1|Audit 1]]  Progress Report  
+*    Review [[Audit 2|Audit 2]]  Progress Report    
+*    Review [[Audit 2|Audit 2]]  Progress Report    
 
 ## Vision and Project Aim - EatWithMe
 ### Context  
