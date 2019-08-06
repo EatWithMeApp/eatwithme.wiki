@@ -125,7 +125,7 @@ We have moved away from Azure DevOps to Github use for Project Backlog, task all
 
 **Code Repository**
  
-[Github]()
+[Github]()  
 [Invision]()  
 
 * MVP will be written in Dart using Google Flutter (see App Technology Research for our decision process)  
@@ -139,48 +139,30 @@ We have moved away from Azure DevOps to Github use for Project Backlog, task all
 [Google Docs](https://drive.google.com/open?id=1uy7FvAyrGk5T-nk2WslD6AiAzaUevFXb)  
     
 
-**Team and Client Communication**
+**Team and Client Communication**  
 [Slack #general](https://eatwithmeapp.slack.com/messages/CGL884B2T)  
 
 [Slack #techlauncher](https://eatwithmeapp.slack.com/messages/CGRSHARFF)  
 
-[Slack #checkins]( 
+[Slack #checkins](https://eatwithmeapp.slack.com/messages/CGYKF1PC6)  
 
-Slack #development
+[Slack #development](https://eatwithmeapp.slack.com/messages/CGYKFNH9C)  
 
-Slack #research
+[Slack #research](https://eatwithmeapp.slack.com/messages/CGX6J3ZS6)  
 
-Slack #meeting_minutes
-We use Slack to communicate with our client at any time. It is highly effective for maintaining our client-team relationship. (#general, #meeting_minutes)
+[Slack #meeting_minutes](https://eatwithmeapp.slack.com/messages/CH1AJNK34)  
 
-We use also use Slack for consistent team communication (#techlauncher, #checkins, #development, #research)
-Languages and Framework
-Google Flutter
 
-Bubble.is
-MVP will be written in Dart using Flutter (see App Technology Research for our decision process)
+### Techlauncher Links  
+[Project Home Folder](https://drive.google.com/open?id=16uIr0RZ5p3O8lrxNALk2mq3OdeRfsjsv)  
 
-Existing proof of concept is written in bubble.is
-Techlauncher Links
-Project Home Folder
-Project Home Folder 
-Design and Analysis Documents
-Design and Analysis Folder
-Meeting Notes
-Client Meetings
+[[Design and Analysis Documents|Design and Analysis Documents]]  
 
-Group Meetings
-Tutor Meetings
-Project Management Folder
-Project Management Folder
-Feedback and Reflection Log
-Feedback and Reflection Log
-Statement of Work
-Statement of Work
-App Technology Research
-App Technology Research
-App Technology Research Grid
-Glossary
-Team terminology and glossary can be found here.
+[[Feedback and Reflection Log|Feedback and Reflection Log]]  
 
-***
+[[Statement of Work|Statement of Work]]  
+
+[[App Technology Research|App Technology Research]]  
+
+[[Glossary|Glossary]]  
+ 
