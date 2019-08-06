@@ -5,7 +5,7 @@
      
 *    Review [[Audit 1|https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Progress-Reports#audit-1-progress-report]]  Progress Report  
 *    Review [[Audit 2|https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Progress-Reports#audit-2-progress-report]]  Progress Report    
-*    Review [[Audit 2|https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Progress-Reports#audit-3-progress-report]]  Progress Report    
+*    Review [[Audit 3|https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Progress-Reports#audit-3-progress-report]]  Progress Report    
 
 ## Vision and Project Aim - EatWithMe
 ### Context  
