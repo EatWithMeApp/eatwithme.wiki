@@ -1,4 +1,5 @@
 # Quick Links to Specific Meeting Minutes
+* [Team Meeting - 31st July 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes/_edit#meeting-31st-july-2019)
 
 # Meeting Template
 ## Attendance
@@ -12,6 +13,9 @@
 # Meeting 31st July 2019
 ## Attendance
 * Brian, Ben, Joel, Tianning, Tingwei
+
+## Apologies
+* Guang
 
 ## Notes
 * Current Sprint Wk 2-3
