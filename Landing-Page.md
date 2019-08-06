@@ -99,8 +99,8 @@ Lead Developer: Organises integration of app components built by the team and ca
 ## Techlauncher Links  
 * [Project Home Folder](https://github.com/MufasaTheMusician/eatwithme/wiki)
 * [Design and Analysis Folder](https://drive.google.com/drive/u/0/folders/16uIr0RZ5p3O8lrxNALk2mq3OdeRfsjsv)
-* TODO Link to feedback and reflection log
-* TODO link to new statement of work
+* [Feedback and Reflection Log](https://github.com/MufasaTheMusician/eatwithme/wiki/Feedback-and-Reflection-Log)
+* [Statement of Work](https://github.com/MufasaTheMusician/eatwithme/wiki/Statement-of-Work)
 * [Glossary](https://github.com/MufasaTheMusician/eatwithme/wiki/Glossary)
  
 ## Legacy Links
