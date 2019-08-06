@@ -75,51 +75,37 @@ Lead Developer: Organises integration of app components built by the team and ca
 * Regular Client Communication
   * Via various Slack channels whenever clarification/updating is needed 
 
-### Task Allocations
+## Task Allocations
 * Task allocations will be reflected via the Github Issues and Projects tabs
 
 ## Quick Links
-
-**Code Repository**
- 
-[Github](https://github.com/MufasaTheMusician/eatwithme)  
-[Invision](https://projects.invisionapp.com/prototype/EatWithMe-Testing-Ver2-cjuqyaoy1002rdp01igmfe90m)  
-
+### Code Repository
+* [Github](https://github.com/MufasaTheMusician/eatwithme)  
+* [Invision](https://projects.invisionapp.com/prototype/EatWithMe-Testing-Ver2-cjuqyaoy1002rdp01igmfe90m) 
 * MVP will be written in Dart using Google Flutter (see App Technology Research for our decision process)  
 * Invision is the interactive wireframe for Proof of Concept demonstration and UI/UX testing  
     
-**Sprint Tools**  
-[sprint](https://github.com/MufasaTheMusician/eatwithme/projects/2)  
-[backlog](https://github.com/MufasaTheMusician/eatwithme/issues)  
-    
-**Documentation and Governance**  
-[Google Docs](https://drive.google.com/open?id=1uy7FvAyrGk5T-nk2WslD6AiAzaUevFXb)  
-    
+### Sprint Tools
+* [Backlog](https://github.com/MufasaTheMusician/eatwithme/issues)
+* [Sprints](https://github.com/MufasaTheMusician/eatwithme/projects/2)
 
-**Team and Client Communication**  
-[Slack #general](https://eatwithmeapp.slack.com/messages/CGL884B2T)  
+### Documentation and Governance
+[Google Docs](https://drive.google.com/open?id=1uy7FvAyrGk5T-nk2WslD6AiAzaUevFXb)
 
-[Slack #techlauncher](https://eatwithmeapp.slack.com/messages/CGRSHARFF)  
+### Team and Client Communication
+* [Slack #general](https://eatwithmeapp.slack.com/messages/CGL884B2T)
+* [Slack #techlauncher](https://eatwithmeapp.slack.com/messages/CGRSHARFF)
+* [Slack #checkins](https://eatwithmeapp.slack.com/messages/CGYKF1PC6)
+* [Slack #development](https://eatwithmeapp.slack.com/messages/CGYKFNH9C)
+* [Slack #research](https://eatwithmeapp.slack.com/messages/CGX6J3ZS6)
+* [Slack #meeting_minutes](https://eatwithmeapp.slack.com/messages/CH1AJNK34)
 
-[Slack #checkins](https://eatwithmeapp.slack.com/messages/CGYKF1PC6)  
-
-[Slack #development](https://eatwithmeapp.slack.com/messages/CGYKFNH9C)  
-
-[Slack #research](https://eatwithmeapp.slack.com/messages/CGX6J3ZS6)  
-
-[Slack #meeting_minutes](https://eatwithmeapp.slack.com/messages/CH1AJNK34)  
-
-
-### Techlauncher Links  
-[Project Home Folder](https://drive.google.com/open?id=16uIr0RZ5p3O8lrxNALk2mq3OdeRfsjsv)  
-
-[[Design and Analysis Documents|Design and Analysis Documents]]  
-
-[[Feedback and Reflection Log|Feedback and Reflection Log]]  
-
-[[Statement of Work|Statement of Work]]  
-
-[[App Technology Research|App Technology Research]]  
-
-[[Glossary|Glossary]]  
+## Techlauncher Links  
+* [Project Home Folder](https://github.com/MufasaTheMusician/eatwithme/wiki)
+* [Design and Analysis Folder](https://drive.google.com/drive/u/0/folders/16uIr0RZ5p3O8lrxNALk2mq3OdeRfsjsv)
+* TODO Link to feedback and reflection log
+* TODO link to new statement of work
+* TODO link to new glossary
  
+## Legacy Links
+* [Legacy Project Management  (Google Drive) - Semester 1 2019](https://drive.google.com/drive/u/0/folders/1uy7FvAyrGk5T-nk2WslD6AiAzaUevFXb)
