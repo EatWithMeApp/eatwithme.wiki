@@ -1,5 +1,5 @@
 # Quick Links to Specific Meeting Minutes
-* [Team Meeting - 31st July 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes/_edit#meeting-31st-july-2019)
+* [Team Meeting - 31st July 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes/#meeting-31st-july-2019)
 
 # Meeting Template
 ## Attendance
