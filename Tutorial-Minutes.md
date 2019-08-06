@@ -1,4 +1,5 @@
 # Quick Links to Specific Tutorial Meeting Minutes
+[Tutorial - 1st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-1st-august-2019)
 
 ***
 
@@ -49,5 +50,4 @@
 * Sprint as planned
 * Consider Apple ID
 
-
-## Actions
+***
