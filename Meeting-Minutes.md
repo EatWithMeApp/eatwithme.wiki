@@ -72,13 +72,13 @@
 ***
 # Meeting 7th August 2019
 ## Logistics
-* Time: 6pm - 
+* Time: 6pm - 7:45pm
 * Location: Marie Ray Teaching Building Room 3.03
 
 ## Attendance
-* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+* Brian, Ben, Joel, Tianning, Tingwei, Guang
 ## Apologies
-
+* Masaba
 ## Notes
 * Documentation Done - need to update Statement of work for this semester
 * Refactoring  - hopefully done by next week
