@@ -103,27 +103,31 @@
   * Play Store - set up by Masaba
   * App Store - need Masaba to update personal details and provide Permission Slip
   * Blocking Feature (High Priority) (Dependent on Refactoring)
-    * UI button to block from profile page
+    * UI button to block from profile page (Block button -> Map Screen)
     * Hide from map
     * Removing Chat
     * Preventing future chat
-    * Block button -> Map Screen
-    * Firebase and UI Changes
+    * Open Profile from chat
     * Testing
-  * Open Profile from Chat
   * Interests
     * Wireframe for new UI
     * UI Testing
     * Building UI
     * Implementing Logic - read/write to Firebase. Picking Interests
     * Firebase - importing interests, scoring system (how matching occurs)
+  * Refactoring
+    * Login refactor
+    * Map + profile card refactor
+    * ChatRoom list refactor
+    * Chat refactor (unblocks Blocking Users feature)
+    * EditProfile refactor
 
 ## Actions
 * Audit Plan
   * Elevator Pitch + Background of last semester - Guang
     * App MVP 80%
     * built in Flutter after determining bubble.is wasn't suitable
-  * Communications (Client Situation) - Ben
+  * Communications (Client Situation, break + current status) - Ben
   * Wiki/documentation changes - Joel
     * Drive -> GitHub
     * Using Wiki + GitHub issues
@@ -136,7 +140,7 @@
   * Next Sprint - Tianning
     * Tagging
     * CI/CD
-    * Stores
+    * App/Play Stores
     * Refactoring
     * Interests
     * Blocking
