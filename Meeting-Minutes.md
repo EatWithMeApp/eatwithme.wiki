@@ -76,7 +76,7 @@
 * Location: Marie Ray Teaching Building Room 3.03
 
 ## Attendance
-* Brian, Ben, Joel, Tianning, Tingwei, Guang
+* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
 ## Apologies
 
 ## Notes
@@ -89,6 +89,7 @@
 * Created Codemagic once for Android
   * Dependency Errors
 * Try to add comments directly to cards to showcase discussion
+* After finishing working on something add quick comment on issue cards
 * For next sprint
   * All features from last meeting need to be added as cards to issues (1hr)
   * Link cards to wiki meeting minutes to more easily showcase progress (1hr)
@@ -97,10 +98,16 @@
     * Assignee's
     * Meeting that they are brought up in (e.g. date)
     * Blocked by?
+    * Difficulty (story points)
   * CI/CD - migrate CI/CD on local repos to master branch (1-2 weeks)
   * Play Store - set up by Masaba
   * App Store - need Masaba to update personal details and provide Permission Slip
   * Blocking Feature (High Priority) (Dependent on Refactoring)
+    * UI button to block from profile page
+    * Hide from map
+    * Removing Chat
+    * Preventing future chat
+    * Block button -> Map Screen
     * Firebase and UI Changes
     * Testing
   * Open Profile from Chat
@@ -112,3 +119,24 @@
     * Firebase - importing interests, scoring system (how matching occurs)
 
 ## Actions
+* Audit Plan
+  * Elevator Pitch + Background of last semester - Guang
+    * App MVP 80%
+    * built in Flutter after determining bubble.is wasn't suitable
+  * Communications (Client Situation) - Ben
+  * Wiki/documentation changes - Joel
+    * Drive -> GitHub
+    * Using Wiki + GitHub issues
+  * Code Refactoring - Brian
+    * Why + brief detail + benefits
+  * CI/CD - Tingwei
+    * Master/Dev
+    * PRs -> Review -> CI/CD
+    * dev path to APK, master to App/Play Store
+  * Next Sprint - Tianning
+    * Tagging
+    * CI/CD
+    * Stores
+    * Refactoring
+    * Interests
+    * Blocking
