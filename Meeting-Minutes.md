@@ -140,3 +140,14 @@
     * Refactoring
     * Interests
     * Blocking
+
+* Issue Tagging - Joel
+* CI/CD - Guang + Tingwei
+* Refactoring - Brian
+* Blocking - Tianning + Joel
+* Interests - Brian + Joel + Tianning
+  * Building UI
+  * Implementing picking interests + Firebase read/write
+* Interests - Ben
+  * Wireframes
+  * UI Testing
