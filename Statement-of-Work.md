@@ -1,14 +1,27 @@
 This is the current list of priorities for the team to work on. The list may be subject to change depending of results of platform research and further development.
 
-# MVP
-These are the critical features that will need to be developed in Flutter. Most of these features exist in bubble.is and may just need minor fixes and improvement for the Proof of Concept. These are covered under the existing user stories provided by the client, as well as our own inclusions/revision to the client's user stories. 
+# "Launch Properly, be Polished"
+As the team nearly completed the MVP last semester there are not as many features to implement but rather a lot of polishing and back-end work as well as expanding and updating already existing features. 
+* Metrics
+  * Defining
+  * "Implementing"
+* Polish
+  * Menu
+  * UI
+  * Animations
+* Release
+  * CI/CD
+  * BETA ASAP
+  * Intend for full release at showcase
 
-* Example Feature
-  * Example user story 1: 
-  * Example user story 2: 
-* Example feature 2
-  * example user story 1:
-  * example user story 2:
+# Features
+These are the new features that the team will implement this semester using Google Flutter. Features are accompanied by user stories. 
+
+* Blocking
+  * As a user I would like to be able to block a user who I see on the map and do not wish to initiate a chat with and do not wish them to start a chat with me 
+  * As a user I would like to be able to block a user who said something rude/offensive etc. over active chat 
+* Notifications
+  * As a user I would like to receive push notifications when someone has messaged me on the app
 
 # Future Work
 These are the future features for later work. They will be assessed and prioritised as development time becomes available.
