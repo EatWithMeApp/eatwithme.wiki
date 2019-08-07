@@ -13,6 +13,9 @@ As the team nearly completed the MVP last semester there are not as many feature
   * CI/CD
   * BETA ASAP
   * Intend for full release at showcase
+* Interests
+  * Expand functionality (utilising a Firebase database)
+  * More robust matching system (e.g. scoring system, implicit matching)
 
 # Features
 These are the new features that the team will implement this semester using Google Flutter. Features are accompanied by user stories. 
