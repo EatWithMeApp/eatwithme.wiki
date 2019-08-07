@@ -1,5 +1,6 @@
 # Quick Links to Specific Meeting Minutes
 * [Team Meeting - 31st July 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes/#meeting-31st-july-2019)
+* [Team Meeting - 7th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-7th-august-2019)
 
 ***
 
@@ -75,9 +76,39 @@
 * Location: Marie Ray Teaching Building Room 3.03
 
 ## Attendance
-* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+* Brian, Ben, Joel, Tianning, Tingwei, Guang
 ## Apologies
 
 ## Notes
+* Documentation Done - need to update Statement of work for this semester
+* Refactoring  - hopefully done by next week
+  * Chat needs to be done
+  * Testing
+  * Profile page
+  * No anticipated roadblocks
+* Created Codemagic once for Android
+  * Dependency Errors
+* Try to add comments directly to cards to showcase discussion
+* For next sprint
+  * All features from last meeting need to be added as cards to issues (1hr)
+  * Link cards to wiki meeting minutes to more easily showcase progress (1hr)
+  * Issue Tagging (1hr)
+    * Sprints
+    * Assignee's
+    * Meeting that they are brought up in (e.g. date)
+    * Blocked by?
+  * CI/CD - migrate CI/CD on local repos to master branch (1-2 weeks)
+  * Play Store - set up by Masaba
+  * App Store - need Masaba to update personal details and provide Permission Slip
+  * Blocking Feature (High Priority) (Dependent on Refactoring)
+    * Firebase and UI Changes
+    * Testing
+  * Open Profile from Chat
+  * Interests
+    * Wireframe for new UI
+    * UI Testing
+    * Building UI
+    * Implementing Logic - read/write to Firebase. Picking Interests
+    * Firebase - importing interests, scoring system (how matching occurs)
 
 ## Actions
