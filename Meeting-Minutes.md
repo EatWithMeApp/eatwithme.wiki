@@ -21,7 +21,7 @@
 # Meeting 31st July 2019
 ## Logistics
 * Time: 6pm-7pm
-* Location: Marie Ray Teaching Building
+* Location: Marie Ray Teaching Building Room 3.03
 
 ## Attendance
 * Brian, Ben, Joel, Tianning, Tingwei
@@ -69,3 +69,15 @@
 * Wiki - Joel + Tianning
 
 ***
+# Meeting 7th August 2019
+## Logistics
+* Time: 6pm - 
+* Location: Marie Ray Teaching Building Room 3.03
+
+## Attendance
+* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+## Apologies
+
+## Notes
+
+## Actions
