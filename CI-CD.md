@@ -1,4 +1,4 @@
-* Why CI/CD
+# * Why CI/CD
   
 CI/CD means continuous integration and continuous delivery. These two are helpful when releasing apps to app stores. Continuous integration will help the team avoid integration problem by automatic testing. Continuous delivery will at last build one apk file and the app to the app stores.
 
