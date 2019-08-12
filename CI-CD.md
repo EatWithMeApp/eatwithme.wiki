@@ -2,7 +2,7 @@
   
 CI/CD means continuous integration and continuous delivery. These two are helpful when releasing apps to app stores. Continuous integration will help the team avoid integration problem by automatic testing. Continuous delivery will at last build one apk file and the app to the app stores.
 
-#How it works in our group
+# How it works in our group
   
 In our plan, there will be two branches: master and development. Development branch is for us to integrate future features, accept pull requests and test the code automatically with unit tests. It will output an .apk. After features of sprints all done and passing the tests, master branch will accept the code as updated version of app. The master branch will be published to play stores/app stores.
   
