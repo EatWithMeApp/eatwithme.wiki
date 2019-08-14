@@ -170,13 +170,39 @@
 * Joel, Masaba
 ## Notes
 * Status
+    * Not much progress since audit
+    * Most blocked refactoring is done
 * Audit Feedback
+     * Mostly positive
+     * Improvements from feedback:
+         * Implementing a more formal decision making process
+         * New feature suggestions given during audit (geographic-constraint security, 'friends of ANU')
+         * Breaking down epics more clearly
 * Sprint Review + Planning
+    * Chat refactoring left to do
+    * Unblocked cards should be clear on ZenHub
+    * CI CD to be integrated in master/dev branches
+        * No exposing API keys
+    * Story pointing all the cards for Sprint 2
 * Open Day plan
+    * Print showcase poster
+    * InVision prototype
+    * Build on someone's phone
+    * UX testing?
 * Mentoring Meeting prep
+    * Friday 10am
+    * Good experience for us and valuable for Masaba
+    * Good networking/contact
 * Stand up process discussion
+    * Check with Masaba would like to receive information
+    * Reduce to once a week as we transition to using ZenHub more
 * CI/CD discussion
+    * Needs to be moved to main branches
 * Refactoring discussion
+    * Underway. 
+    * Hopefully done within the week
 ## Actions
-
+    * Everyone's ZenHub tasks
+    * Book meeting with Masaba
+    * Meeting with Craig (CBRIN)
 ***
