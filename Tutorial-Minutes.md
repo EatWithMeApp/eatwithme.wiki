@@ -63,7 +63,8 @@
 
 * Feedback
 * Zenhub
-** Question about how to show items worked on in Sprint 1 but completed Sprint 2
+    * Question about how to show items worked on in Sprint 1 but completed Sprint 2
+    * Story point division
 
 ## Actions
 
