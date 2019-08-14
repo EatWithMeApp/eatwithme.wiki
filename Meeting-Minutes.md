@@ -1,6 +1,7 @@
 # Quick Links to Specific Meeting Minutes
 * [Team Meeting - 31st July 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes/#meeting-31st-july-2019)
 * [Team Meeting - 7th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-7th-august-2019)
+* [Team Meeting - 14th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-14th-august-2019)
 
 ***
 
@@ -158,7 +159,7 @@
 
 ***
 
-# Meeting 14th August
+# Meeting 14th August 2019
 ## Logistics
 * Time: 1800-
 * Location: Kambri
