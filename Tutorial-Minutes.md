@@ -1,5 +1,6 @@
 # Quick Links to Specific Tutorial Meeting Minutes
-[Tutorial - 1st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-1st-august-2019)
+* [Tutorial - 1st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-1st-august-2019)
+* [Tutorial - 15th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-15th-august-2019)
 
 ***
 
@@ -49,5 +50,21 @@
 * Audit Prep
 * Sprint as planned
 * Consider Apple ID
+
+***
+
+# Tutorial 15th August 2019
+## Logistics
+* Location: Ian Ross Room 221
+* Time: 3pm - 5pm
+* Tutor: Elena Williams
+
+## Notes
+
+* Feedback
+* Zenhub
+** Question about how to show items worked on in Sprint 1 but completed Sprint 2
+
+## Actions
 
 ***
