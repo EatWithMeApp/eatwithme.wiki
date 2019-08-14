@@ -156,5 +156,26 @@
   * Wireframes
   * UI Testing
 
+***
+
+# Meeting 14th August
+## Logistics
+* Time: 1800-
+* Location: Kambri
+
+## Attendance
+* Brian, Ben, Tianning, Tingwei, Guang 
+## Apologies
+* Joel, Masaba
+## Notes
+* Status
+* Audit Feedback
+* Sprint Review + Planning
+* Open Day plan
+* Mentoring Meeting prep
+* Stand up process discussion
+* CI/CD discussion
+* Refactoring discussion
+## Actions
 
 ***
