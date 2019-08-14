@@ -15,4 +15,6 @@ There are several CI/CD supporting flutter: Fledge, Fastlane, and Codemagic. Aft
 Fastlane is the official CI/CD which flutter supports. However, it lacks visual interface and mostly run locally. That will bring inconvenience to out team.
   
 Codemagic was developed by a team from Nevercode last year. This is the link: https://codemagic.io. It supports to directly read and test the git repo and control development environment, including version of flutter, or Xcode. Also, it is able to release the app to app stores (required specific accounts), emails, and even slack. This platform has grown to one of the most popular CI/CD for flutter.
-  
+
+# Screenshots
+
