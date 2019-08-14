@@ -205,4 +205,11 @@
     * Everyone's ZenHub tasks
     * Book meeting with Masaba
     * Meeting with Craig (CBRIN)
+    * Story point estimates
+        * Brian: 25 + comms
+        * Ben: 12 + comms
+        * Guang: 32
+        * Tingwei: 32
+        * Tianning: 16
+        * Joel: 15
 ***
