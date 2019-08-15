@@ -64,9 +64,9 @@
 * Feedback
 * Zenhub
     * Question about how to show items worked on in Sprint 1 but completed Sprint 2
-       * Split the item between the two sprints
-    * Story point division
-       * Double count the story points
+       * Split the item between the two sprints (e.g. Part 1, Part 2)
+    * Story point division - how to count story points per user when there are two on a ticket
+       * Double count the story points for the users (i.e. 13 for each, not 13/2)
 
 ## Actions
 
