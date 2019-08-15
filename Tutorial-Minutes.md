@@ -64,7 +64,9 @@
 * Feedback
 * Zenhub
     * Question about how to show items worked on in Sprint 1 but completed Sprint 2
+       * Split the item between the two sprints
     * Story point division
+       * Double count the story points
 
 ## Actions
 
