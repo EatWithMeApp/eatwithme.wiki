@@ -214,9 +214,7 @@
         * Joel: 15
 ***
 
-Client Meeting 18th of August 2019
-
-# Meeting Template
+# Client Meeting 18th August 2019
 ## Logistics
 * Time:17:00
 * Location:Video Call
@@ -227,8 +225,25 @@ Client Meeting 18th of August 2019
 
 ## Notes
 * Update on progress
-   * 
+    * Chat refactor finished
+    * CI/CD hopefully finished this sprint
+    * Blocking feature focus of this sprint
+    * Interests page 
 * Update from Masaba
+    * Catalyser
+        * Education based right now
+    * Developer accounts
+        * Ben to make Apple dev account
+        * Google dev account already created
+    * Website
+        * GoDaddy account details received
+        * Domains purchased
+           * Hosting included
 * Meeting with Craig
+    * Release and get CX feedback as soon as possible
+    * Be self-led
 
 ## Actions
+* New shadows to sign NDA
+* Apple Developer accounts
+* 
