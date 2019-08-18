@@ -213,3 +213,21 @@
         * Tianning: 16
         * Joel: 15
 ***
+
+Client Meeting 18th of August 2019
+
+# Meeting Template
+## Logistics
+* Time:17:00
+* Location:Video Call
+
+## Attendance
+* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+## Apologies
+
+## Notes
+* Update on progress
+* Update from Masaba
+* Meeting with Craig
+
+## Actions
