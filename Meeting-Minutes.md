@@ -227,6 +227,7 @@ Client Meeting 18th of August 2019
 
 ## Notes
 * Update on progress
+   * 
 * Update from Masaba
 * Meeting with Craig
 
