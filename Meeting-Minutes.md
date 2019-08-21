@@ -274,10 +274,14 @@ Joel
   * Identify cards that might not be done and need to get split into the next sprint
   * Identify new cards to start on in this sprint
 * Estimate next sprint items
+  * See board
 * Open Day - confirm day, duration, shifts
+  * 31st August, will ask for 11-2 shift
 * Any points from client meeting
 * Make tutorial agenda
+  * Interest matching/mapping issue
 * Anything we need to prepare for next audit including doco
+  * Not just yet
 
 ## Actions
 
