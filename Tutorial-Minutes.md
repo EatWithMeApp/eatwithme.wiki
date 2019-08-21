@@ -83,6 +83,7 @@
 * Interest schema/matching
 * Progress report
 * NDAs
+* Outcome of mentor meeting
 
 ## Actions
 
