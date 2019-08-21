@@ -3,6 +3,7 @@
 * [Team Meeting - 7th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-7th-august-2019)
 * [Team Meeting - 14th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-14th-august-2019)
 * [Client Meeting - 18th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-18th-august-2019)
+* [Team Meeting - 21st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-21st-august-2019)
 
 ***
 
@@ -249,3 +250,33 @@ Joel
 * New shadows to sign NDA
 * Apple Developer accounts
 * Mock-up website
+
+***
+
+# Meeting 21st August 2019
+## Logistics
+* Time: 1800-
+* Location: Kambri
+
+## Attendance
+* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+## Apologies
+
+## Notes
+* Progress update
+  * CI/CD
+  * Flare
+  * Interests/blocking
+  * Refactoring
+* Plan next sprint
+  * Identify cards that might not be done and need to get split into the next sprint
+  * Identify new cards to start on in this sprint
+* Estimate next sprint items
+* Open Day - confirm day, duration, shifts
+* Any points from client meeting
+* Make tutorial agenda
+* Anything we need to prepare for next audit including doco
+
+## Actions
+
+***
