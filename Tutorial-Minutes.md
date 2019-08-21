@@ -71,3 +71,19 @@
 ## Actions
 
 ***
+
+# Tutorial 22nd August 2019
+## Logistics
+* Location: Ian Ross Room 221
+* Time: 3pm - 5pm
+* Tutor: Elena Williams
+
+## Notes
+
+* Interest schema/matching
+* Progress report
+* NDAs
+
+## Actions
+
+***
