@@ -259,8 +259,9 @@ Joel
 * Location: Kambri
 
 ## Attendance
-* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+* Brian, Ben, Tianning, Tingwei, Guang, Masaba
 ## Apologies
+* Joel
 
 ## Notes
 * Progress update
