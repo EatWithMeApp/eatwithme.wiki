@@ -268,6 +268,7 @@ Joel
   * Flare
   * Interests/blocking
   * Refactoring
+* Interest database schema (#28)
 * Plan next sprint
   * Identify cards that might not be done and need to get split into the next sprint
   * Identify new cards to start on in this sprint
