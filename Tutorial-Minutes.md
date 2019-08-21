@@ -1,6 +1,7 @@
 # Quick Links to Specific Tutorial Meeting Minutes
 * [Tutorial - 1st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-1st-august-2019)
 * [Tutorial - 15th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-15th-august-2019)
+* [Tutorial - 22nd August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Tutorial-Minutes/#tutorial-22nd-august-2019)
 
 ***
 
