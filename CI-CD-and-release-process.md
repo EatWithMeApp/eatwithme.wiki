@@ -23,3 +23,26 @@ Codemagic was developed by a team from Nevercode last year. This is the link: ht
 
 # Screenshots
 
+# Release process 
+## 1.Android (google play)
+Overall [instruction](https://support.google.com/googleplay/android-developer/answer/113469#store_listing)  
+
+1. Turn our app to APK format. Android App Bundle is recommended by google play.(The Android App Bundle is Android's new, official publishing format that offers a more efficient way to build and release your app. )
+2. upload(include register as a developer, set region and language and so on (easy))
+Release test vision:  https://support.google.com/googleplay/android-developer/answer/3131213
+3. Prepare for a Google Play store listing :https://developer.android.com/distribute/best-practices/launch/store-listing.html
+4. Because your testers can't leave public reviews on Google Play, it's a good idea to include a feedback channel or let your users know how they can provide you with feedback (by email, website, or a message forum).
+
+
+Ps: there is a limit for the version and size of APK
+
+
+## 2.Apple (Apple Store)
+1. Upload beta build in App Store Connect.
+2. internal test(up to 25 testers),external test(up to 10,000 testers).When you add the first build of your app to a group, the build gets sent to beta app review to make sure it follows the [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/). 
+3. Using testers’ email address or public links to invite tester.
+4. Testers need to download TestFlight to make installation sample.(IOS 8 or later required)
+
+	Ps :In App store Review Guideline, there is a part about data security and legal. 
+
+
