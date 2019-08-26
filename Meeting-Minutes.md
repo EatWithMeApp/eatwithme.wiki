@@ -294,18 +294,24 @@ Joel
 * Location: Online
 
 ## Attendance
-* Brian, Joel, Tianning, Tingwei, Guang, Masaba
+* Brian, Tianning, Tingwei, Guang, Masaba
 ## Apologies
-Ben
+* Ben, Joel
 ## Notes
 
 * CI/CD Progress
 * Blocking progress (where to split)
+  * Reflected in Zenhub
 * iOS bug progress
+  * Merge coming
 * Sprint 2 to 3
+  * Reflected in Zenhub
 * Confirm alpha release
+  * Reflected in Zenhub
 * Audit
+  * Will record like we did last time for Masaba
 * Interests and discussion from tutorial
+  * Masaba is on board with ideas so far (see Zenhub)
 
 ## Actions
 
