@@ -4,7 +4,7 @@
 * [Team Meeting - 14th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-14th-august-2019)
 * [Client Meeting - 18th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-18th-august-2019)
 * [Team Meeting - 21st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-21st-august-2019)
-* [Team Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
+* [Client Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
 
 ***
 
