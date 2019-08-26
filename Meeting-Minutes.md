@@ -4,6 +4,7 @@
 * [Team Meeting - 14th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-14th-august-2019)
 * [Client Meeting - 18th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-18th-august-2019)
 * [Team Meeting - 21st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-21st-august-2019)
+* [Team Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
 
 ***
 
@@ -282,6 +283,29 @@ Joel
   * Interest matching/mapping issue
 * Anything we need to prepare for next audit including doco
   * Not just yet
+
+## Actions
+
+***
+
+# Meeting 26th August 2019
+## Logistics
+* Time: 7:15
+* Location: Online
+
+## Attendance
+* Brian, Joel, Tianning, Tingwei, Guang, Masaba
+## Apologies
+Ben
+## Notes
+
+* CI/CD Progress
+* Blocking progress (where to split)
+* iOS bug progress
+* Sprint 2 to 3
+* Confirm alpha release
+* Audit
+* Interests and discussion from tutorial
 
 ## Actions
 
