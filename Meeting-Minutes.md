@@ -335,7 +335,10 @@ Joel
   * UI
   * Intro/new account flow
   * Algorithm
-* Sprint 3 estimation and tasking (building from Brian's initial on Monday)
+* Sprint 3 (building from Brian's initial on Monday)
+  * Split outstanding from Sprint 2 into completed and to do for Sprint 3
+  * Estimation
+  * Allocation
 * Audit
   * Intro
   * CI/CD / Accounts
