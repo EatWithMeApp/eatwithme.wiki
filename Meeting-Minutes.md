@@ -5,7 +5,7 @@
 * [Client Meeting - 18th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-18th-august-2019)
 * [Team Meeting - 21st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-21st-august-2019)
 * [Client Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
-* [Client Meeting - 28th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-28th-august-2019)
+* [Team Meeting - 28th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-28th-august-2019)
 
 ***
 
@@ -345,6 +345,10 @@ Joel
   * Release plan (initial alpha and ANU release at Showcase)
   * Blocking / Notifications?
   * Interests
+* Open Day
+  * Allocate shifts
+  * Ensure everyone has a good build
+  * Any materials?
 
 
 ## Actions
