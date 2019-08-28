@@ -5,6 +5,7 @@
 * [Client Meeting - 18th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-18th-august-2019)
 * [Team Meeting - 21st August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-21st-august-2019)
 * [Client Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
+* [Client Meeting - 28th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-28th-august-2019)
 
 ***
 
@@ -312,6 +313,36 @@ Joel
   * Will record like we did last time for Masaba
 * Interests and discussion from tutorial
   * Masaba is on board with ideas so far (see Zenhub)
+
+## Actions
+
+***
+
+# Meeting 28th August 2019
+## Logistics
+* Time: 6pm
+* Location: Kambri
+
+## Attendance
+* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+## Apologies
+
+## Notes
+* CI/CD (including iOS)
+* Accounts progress
+* Blocking progress
+* Interests
+  * UI
+  * Intro/new account flow
+  * Algorithm
+* Sprint 3 estimation and tasking (building from Brian's initial on Monday)
+* Audit
+  * Intro
+  * CI/CD / Accounts
+  * Release plan (initial alpha and ANU release at Showcase)
+  * Blocking / Notifications?
+  * Interests
+
 
 ## Actions
 
