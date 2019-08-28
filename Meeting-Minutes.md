@@ -335,6 +335,8 @@ Joel
   * UI
   * Intro/new account flow
   * Algorithm
+    * Explicit/implicit matching + scoring
+  * Update cards with designs etc.
 * Sprint 3 (building from Brian's initial on Monday)
   * Split outstanding from Sprint 2 into completed and to do for Sprint 3
   * Estimation
