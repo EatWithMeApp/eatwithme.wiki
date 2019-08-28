@@ -342,15 +342,29 @@ Joel, Masaba
   * Estimation
   * Allocation
 * Audit
-  * Intro
-  * CI/CD / Accounts
-  * Release plan (initial alpha and ANU release at Showcase)
-  * Blocking / Notifications?
-  * Interests
+  * Intro (Brian)
+  * Sprint 2 Events (Tingwei)
+    * Bug fixing for iOS devices
+    * Interests implementation discussion
+    * Flare investigation
+    * Begun blocking feature
+    * Settings page
+  * CI/CD / Accounts (Guang)
+    * Dev flow complete
+    * Accounts are being configured to implement master flow, Android one is starting to test, iOS needs more client input to make account (owner of company has to approve things directly etc.)
+  * Interest implementation (Ben)
+    * Option 1: AI vector space (Ben)
+    * Option 2: Tree (Brian)
+  * Mentoring (Joel)
+    * Possible to consult with for any questions, but not a consistent weekly arrangement
+  * Sprint 3 + 4 Plan (Tianning)
+    * Blocking and notifications features
+    * Implementing release to stores
+    * Interests feature
 * Open Day
   * Allocate shifts
-  * Ensure everyone has a good build
-  * Any materials?
+    * 10-12 Ben, Tingwei, Guang
+    * 12-14 Brian, Tianning, Joel
 
 
 ## Actions
