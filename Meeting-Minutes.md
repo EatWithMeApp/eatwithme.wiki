@@ -324,9 +324,9 @@ Joel
 * Location: Kambri
 
 ## Attendance
-* Brian, Ben, Joel, Tianning, Tingwei, Guang, Masaba
+* Brian, Ben, Tianning, Tingwei, Guang, 
 ## Apologies
-
+Joel, Masaba
 ## Notes
 * CI/CD (including iOS)
 * Accounts progress
