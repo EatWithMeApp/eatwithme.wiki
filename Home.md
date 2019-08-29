@@ -13,4 +13,4 @@ Picture this, you’re on your university campus, it’s 9am and all your friend
 * [Audit Minutes](https://github.com/MufasaTheMusician/eatwithme/wiki/Audit-Minutes)
 * [Release Process](https://github.com/MufasaTheMusician/eatwithme/wiki/Release-Process)
 * [Glossary](https://github.com/MufasaTheMusician/eatwithme/wiki/Glossary)
-* [CI CD](https://github.com/MufasaTheMusician/eatwithme/wiki/CI-CD-and-release-process)
+* [CI CD and Release Process](https://github.com/MufasaTheMusician/eatwithme/wiki/CI-CD-and-release-process)
