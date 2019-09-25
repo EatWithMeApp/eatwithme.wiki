@@ -388,6 +388,11 @@ Guang, Tianning, Joel, Masaba
   * Ben: UI, including Buttons and pins in process
   * Brian: Solve the bug of login of EatWithMe Beta version (Need more tests)
 
+* Plan:
+  * Matching Interests
+  * Reimplement UI
+  * Update card regularly
+
 ***
 
 
