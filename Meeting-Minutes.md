@@ -370,3 +370,23 @@ Joel, Masaba
 ## Actions
 
 ***
+
+# Meeting 25th September 2019
+## Logistics
+* Time: 6pm
+* Location: Kambri
+
+## Attendance
+* Brian, Ben, Tingwei,
+## Apologies
+Guang, Tianning, Joel, Masaba
+## Notes
+* States updates:
+  * EatWithMe: Pushed to Google Play as Beta testing. Feedback channel works fine. 
+  * Tingwei: Chatting Notification in process
+  * Ben: UI, including Buttons and pins in process
+  * Brian: Solve the bug of login of EatWithMe Beta version (Need more tests)
+
+***
+
+
