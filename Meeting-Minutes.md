@@ -7,7 +7,7 @@
 * [Client Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
 * [Team Meeting - 28th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-28th-august-2019)
 * [Team Meeting - 25th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-25th-september-2019)
-* [Team Meeting - 29th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-29th-september-2019)
+* [Client Meeting - 29th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-29th-september-2019)
 
 ***
 
@@ -402,16 +402,39 @@ Guang, Tianning, Joel, Masaba
 * Location: Video Call
 
 ## Attendance
-* Brian, Ben, Tingwei,
+* Brian, Ben, Masaba
 ## Apologies
-Guang, Tianning, Joel, Masaba
+Guang, Tianning, Joel, Tingwei
 ## Notes
 * States updates:
   * EatWithMe: Pushed to Google Play as Beta testing. Feedback channel works fine. 
   * Tingwei: Chatting Notification in process
   * Ben: UI, including Buttons and pins in process
-  * Brian: Solve the bug of login of EatWithMe Beta version (Need more tests)
+  * Brian: Patched bugs from initial release. Helping with notifications. User filtering. General assistance.
 
+* Release goals:
+  * Stable Beta for handover
+    * Without a development team to perform production support it wouldn't be feasible to conduct a full release.
+    * Scope:
+      * Updated UI
+      * Chat notifications
+      * Interest filtering
+      * Safety warning splash screen will take the place of safe-zones/times
+        * More scalable and requires less manual maintenance 
+  * Masaba is comfortable with the changes to scope
+
+* Handover:
+  * Handover will transfer Github, Codemagic and Firebase accounts to Masaba
+  * We'll create a document with all websites, their purposes and associated account details
+  * Masaba is unsure where she'll take the app once we step off.
+
+* To do:
+  * Website hosting / business email
+    * Masaba to get GoDaddy Web Hosting
+    * Ben to create website landing page
+  * Apple Dev account
+  * Share beta with shadow team
+    * To collect feedback for Masaba's use. Won't be able to integrate changes by the deadline.
 
 ***
 
