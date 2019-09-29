@@ -7,6 +7,7 @@
 * [Client Meeting - 26th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-26th-august-2019)
 * [Team Meeting - 28th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-28th-august-2019)
 * [Team Meeting - 25th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-25th-september-2019)
+* [Team Meeting - 29th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-29th-september-2019)
 
 ***
 
@@ -392,6 +393,25 @@ Guang, Tianning, Joel, Masaba
   * Matching Interests
   * Reimplement UI
   * Update card regularly
+
+***
+
+# Meeting 29th September 2019
+## Logistics
+* Time: 4pm
+* Location: Video Call
+
+## Attendance
+* Brian, Ben, Tingwei,
+## Apologies
+Guang, Tianning, Joel, Masaba
+## Notes
+* States updates:
+  * EatWithMe: Pushed to Google Play as Beta testing. Feedback channel works fine. 
+  * Tingwei: Chatting Notification in process
+  * Ben: UI, including Buttons and pins in process
+  * Brian: Solve the bug of login of EatWithMe Beta version (Need more tests)
+
 
 ***
 
