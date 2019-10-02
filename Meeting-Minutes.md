@@ -441,8 +441,8 @@ Guang, Tianning, Joel, Tingwei
 
 # Meeting 2nd October 2019
 ## Logistics
-* Time: 4pm
-* Location: Video Call
+* Time: 6 - 8pm
+* Location: Kambri
 
 ## Attendance
 * Brian, Ben, Guang, Tingwei
