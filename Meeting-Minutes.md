@@ -8,6 +8,7 @@
 * [Team Meeting - 28th August 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-28th-august-2019)
 * [Team Meeting - 25th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-25th-september-2019)
 * [Client Meeting - 29th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-29th-september-2019)
+* [Team Meeting - 2nd October 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-2nd-october-2019)
 
 ***
 
@@ -435,6 +436,31 @@ Guang, Tianning, Joel, Tingwei
   * Apple Dev account
   * Share beta with shadow team
     * To collect feedback for Masaba's use. Won't be able to integrate changes by the deadline.
+
+***
+
+# Meeting 2nd October 2019
+## Logistics
+* Time: 4pm
+* Location: Video Call
+
+## Attendance
+* Brian, Ben, Guang, Tingwei
+## Apologies
+Tianning, Joel
+## Notes
+* Masaba will need GoDaddy Hosting paid for by Friday the 4th of the October
+  * Otherwise we won't be able to do an IOS release.
+* Release goals:
+  * Polish UI
+  * Open Beta
+    * Whatever stable build we have by the deadline
+  * Blocking
+  * Chat notifications
+* Handover:
+  * Brian to transfer Repo and Firebase to EatWithMe account
+  * Documentation to be made by other members
+    * CI/CD Documentation being worked on by Guang 
 
 ***
 
