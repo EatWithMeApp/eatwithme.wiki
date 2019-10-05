@@ -11,3 +11,9 @@ We have chosen to use **Codemagic** as our tool for developing CI/CD for our app
 ## More branches
 
 If you want to include more branches in Codemagic, first step is go to "Workflow settings" and click "Duplicate workflow", then you need to change the name of the new workflow you created, then go to the "Build triggers" and set a trigger on this new branch, remember to have "Trigger on every push" ticked, when all done click "save" to save the changes you made.
+
+## Hide credential information
+
+Codemagic provides "environment variables" that are useful for storing information that you do not want to store in the repository, such as your credentials or workflow-specific data, you make use of a number of read-only environment variables that Codemagic exports to customize your builds. The link below describes in detail how to add credential information as environment-variables in Codemagic.
+
+[How to add environment-variables](https://docs.codemagic.io/building/environment-variables/)
