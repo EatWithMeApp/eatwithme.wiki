@@ -471,8 +471,8 @@ Tianning, Joel
 
 ## Attendance
 * Brian, Ben, Joel, Tianning, Tingwei, Guang
-## Apologies
-
+## Apologies  
+* Masaba
 ## Notes
 -
 ## Actions
