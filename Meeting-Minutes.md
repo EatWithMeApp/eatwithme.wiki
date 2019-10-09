@@ -474,7 +474,11 @@ Tianning, Joel
 ## Apologies
 
 ## Notes
-
+-
 ## Actions
 
+### Reflection
+-Better use of story points for estimating workload.  
+-Spent a lot of time on interest matching before the break, should have been scheduled earlier.  
+-Team communication started to wane towards the end, making it difficult to accurately determine workload and when things would be completed by.
 ***
