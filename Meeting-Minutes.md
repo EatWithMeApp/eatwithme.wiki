@@ -9,7 +9,7 @@
 * [Team Meeting - 25th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-25th-september-2019)
 * [Client Meeting - 29th September 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-29th-september-2019)
 * [Team Meeting - 2nd October 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#meeting-2nd-october-2019)
-
+* [Team Meeting - 10th October 2019](https://github.com/MufasaTheMusician/eatwithme/wiki/Meeting-Minutes#Meeting-10th-October-2019)
 ***
 
 # Meeting Template
@@ -464,4 +464,17 @@ Tianning, Joel
 
 ***
 
+# Meeting 10th October 2019
+## Logistics
+* Time: 6pm - 8 pm
+* Location: Kambri
 
+## Attendance
+* Brian, Ben, Joel, Tianning, Tingwei, Guang
+## Apologies
+
+## Notes
+
+## Actions
+
+***
