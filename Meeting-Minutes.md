@@ -474,7 +474,7 @@ Tianning, Joel
 ## Apologies  
 * Masaba
 ## Notes
-# Feature List Comparison
+### Feature List Comparison
 * Semester 1
   * Pre-deployment
   * Users
@@ -489,7 +489,7 @@ Tianning, Joel
   * Improved 'profile customisation'
   * Select interets from list
   * Refactored code to run more efficiently and reduce database reads/write
-# Demo
+### Demo
 * Login
 * Show map
 * Pick a pin
@@ -498,7 +498,7 @@ Tianning, Joel
 * Change interests
 * Filter people
 
-# Comms and Teamwork
+### Comms and Teamwork
 * Slack
 * Github
 * Codemagic
@@ -506,19 +506,19 @@ Tianning, Joel
 * Decisions were made in meetings or over Slack if they were minor
 * Audit reflections discussed in next meeting (in minutes)
 
-# Key Decisions
+### Key Decisions
 * Change in scope due to change in time commitments from team
 * Changed geography safety feature to naming notification like Uber do
 * Lack of client communication resulted in the team picking what features we thought were the most important, then conferred with client when she was next available
 * iOS account could not be made in time (4/10) so we focused efforts on Android release
 * Decision to open beta (region locked to Australia) and lift the email restrictions so client can use it in the future outside of ANU
 
-# Handover and Release
+### Handover and Release
 * Github, Codemagic, Firebase, and Google APIs all in info.eatwithmeapp@gmail.com
 * LastPass account created for Github password (Google password does all Google services)
 * Open beta on Play Store, region lockde to Australia
 
-# Reflection
+### Reflection
 * Better use of story points for estimating workload
 * Spent a lot of time interest matching before break, should have been shelved earlier
 * Team communication started to want towards the end, making it difficult to accurately determine workload and when things would be completed by
