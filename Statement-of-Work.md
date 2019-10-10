@@ -25,9 +25,3 @@ These are the new features that the team will implement this semester using Goog
   * As a user I would like to be able to block a user who said something rude/offensive etc. over active chat 
 * Notifications
   * As a user I would like to receive push notifications when someone has messaged me on the app
-
-# Future Work
-These are the future features for later work. They will be assessed and prioritised as development time becomes available.
-### Higher Priority
-
-### "Nice to have" list (no particular order)
