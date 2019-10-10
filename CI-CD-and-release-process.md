@@ -21,8 +21,6 @@ Fastlane is the official CI/CD which flutter supports. However, it lacks visual 
   
 Codemagic was developed by a team from Nevercode last year. This is the link: https://codemagic.io. It supports to directly read and test the git repo and control development environment, including version of flutter, or Xcode. Also, it is able to release the app to app stores (required specific accounts), emails, and even slack. This platform has grown to one of the most popular CI/CD for flutter.
 
-# Screenshots
-
 # Release process 
 ## 1.Android (google play)
 Overall [instruction](https://support.google.com/googleplay/android-developer/answer/113469#store_listing)  
