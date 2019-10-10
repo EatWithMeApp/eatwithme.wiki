@@ -1,7 +1,3 @@
-# Quick Links to Specific Audit Minutes
-
-***
-
 # Audit Template
 ## Logistics
 * Location: Ian Ross Room 221
@@ -20,10 +16,6 @@
 * Full team attendance, apologies Masaba
 
 ## Notes
-### Shadows
-* 
-
-### Us
 
 ***
 
